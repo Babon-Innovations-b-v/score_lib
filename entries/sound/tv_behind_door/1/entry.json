@@ -1,0 +1,58 @@
+{
+  "address": "sound/tv_behind_door@1",
+  "files": {
+    "audio/generated/places/tv_behind_door.wav": {
+      "bytes": 2206192,
+      "role": "audio",
+      "sha256": "710ec632ee97dbd81120190c89b56ba66501f1c1bdee5df4e3a0477db0b8eaa7"
+    },
+    "preview.png": {
+      "bytes": 2720,
+      "role": "picture",
+      "sha256": "01b18710b69f61da5742eb8a39cd794f56fcdb8cb8d8314cfe8bd9e214060b38"
+    },
+    "sound.json": {
+      "bytes": 1098,
+      "role": "record",
+      "sha256": "801a8f33a33d245c1ddef9d1dcd005f0f9c288c78b8e169f4ed1fa8023bcf3c7"
+    }
+  },
+  "id": "tv_behind_door",
+  "kind": "sound",
+  "picture": {
+    "file": "preview.png",
+    "made_by": "preview/audio.py",
+    "of": "audio/generated/places/tv_behind_door.wav"
+  },
+  "provenance": {
+    "commit": "358cc3f682a1",
+    "files_from": {
+      "audio/generated/places/tv_behind_door.wav": "sound/generated/places/tv_behind_door.wav",
+      "preview.png": "drawn by score_lib preview/audio.py of audio/generated/places/tv_behind_door.wav",
+      "sound.json": "score data/sound/sounds.json brief tv_behind_door (its picked take's record)"
+    },
+    "made_with": [
+      {
+        "by": "moss_soundeffect",
+        "what": "sound/generated/places/tv_behind_door.wav: https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0; prompt: A television playing behind a closed apartment door, heard from the stairwell outside: muffled indistinct voices of a news broadcast and a little music, dull and low through the wood, constant, no words can be made out.; seed 1 (Farm Factory, generated with MOSS-SoundEffect v2.0 (OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d82fbe87fcd5d14e5d100e349c0c3c076d))"
+      }
+    ],
+    "taken_from": "MOSS-SoundEffect v2.0 takes made on this PC's card for score's prologue pages (tools/cloud/moss_sound.py prologue, prologue_moments), chosen and levelled by tools/sound/picker (run.sh auto), each with its waveform picture (score_lib preview/audio.py)",
+    "world": "2099"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "category": [
+      "room"
+    ],
+    "made_by": [
+      "moss"
+    ]
+  },
+  "title": "Tv behind door",
+  "usd": null,
+  "version": 1
+}

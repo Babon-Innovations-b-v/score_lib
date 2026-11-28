@@ -1,0 +1,58 @@
+{
+  "address": "sound/crowd_chant@1",
+  "files": {
+    "audio/generated/places/crowd_chant.wav": {
+      "bytes": 2200432,
+      "role": "audio",
+      "sha256": "174c36e2468479ebe793e67d44b8d1a94df7a215f8c75df0689c7f945fb113a7"
+    },
+    "preview.png": {
+      "bytes": 2825,
+      "role": "picture",
+      "sha256": "7dabc0c927fe4fa1d02124a1eb505fbea95a814c2d9682fd67962514d900f4d0"
+    },
+    "sound.json": {
+      "bytes": 1019,
+      "role": "record",
+      "sha256": "23c67ce00ab8fd0a4f9ad6c5d5a64ac2f3cf3d219a6bc5940bd7971b9cfc10c7"
+    }
+  },
+  "id": "crowd_chant",
+  "kind": "sound",
+  "picture": {
+    "file": "preview.png",
+    "made_by": "preview/audio.py",
+    "of": "audio/generated/places/crowd_chant.wav"
+  },
+  "provenance": {
+    "commit": "358cc3f682a1",
+    "files_from": {
+      "audio/generated/places/crowd_chant.wav": "sound/generated/places/crowd_chant.wav",
+      "preview.png": "drawn by score_lib preview/audio.py of audio/generated/places/crowd_chant.wav",
+      "sound.json": "score data/sound/sounds.json brief crowd_chant (its picked take's record)"
+    },
+    "made_with": [
+      {
+        "by": "moss_soundeffect",
+        "what": "sound/generated/places/crowd_chant.wav: https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0; prompt: A huge crowd in a city square at night chanting a two-syllable slogan together in rhythm, over and over, many thousands of voices echoing off tall buildings, steady and even, no music.; seed 1 (Farm Factory, generated with MOSS-SoundEffect v2.0 (OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d82fbe87fcd5d14e5d100e349c0c3c076d))"
+      }
+    ],
+    "taken_from": "MOSS-SoundEffect v2.0 takes made on this PC's card for score's prologue pages (tools/cloud/moss_sound.py prologue, prologue_moments), chosen and levelled by tools/sound/picker (run.sh auto), each with its waveform picture (score_lib preview/audio.py)",
+    "world": "2099"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "category": [
+      "room"
+    ],
+    "made_by": [
+      "moss"
+    ]
+  },
+  "title": "Crowd chant",
+  "usd": null,
+  "version": 1
+}

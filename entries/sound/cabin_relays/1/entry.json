@@ -1,0 +1,58 @@
+{
+  "address": "sound/cabin_relays@1",
+  "files": {
+    "audio/generated/places/cabin_relays.wav": {
+      "bytes": 2206192,
+      "role": "audio",
+      "sha256": "b158fc70fef44f2c70a1797c5218335137ef24b3c261a77537458c640ff6c22e"
+    },
+    "preview.png": {
+      "bytes": 2842,
+      "role": "picture",
+      "sha256": "5ace03074626a3e2ecf82dae298cf010e8ffb612bbb96755bb3fc61b7389c7b8"
+    },
+    "sound.json": {
+      "bytes": 1084,
+      "role": "record",
+      "sha256": "bb0ba079ba868f2193056e3412a3b5e69a9638fb9310f237caa2ee2308bfd9fe"
+    }
+  },
+  "id": "cabin_relays",
+  "kind": "sound",
+  "picture": {
+    "file": "preview.png",
+    "made_by": "preview/audio.py",
+    "of": "audio/generated/places/cabin_relays.wav"
+  },
+  "provenance": {
+    "commit": "358cc3f682a1",
+    "files_from": {
+      "audio/generated/places/cabin_relays.wav": "sound/generated/places/cabin_relays.wav",
+      "preview.png": "drawn by score_lib preview/audio.py of audio/generated/places/cabin_relays.wav",
+      "sound.json": "score data/sound/sounds.json brief cabin_relays (its picked take's record)"
+    },
+    "made_with": [
+      {
+        "by": "moss_soundeffect",
+        "what": "sound/generated/places/cabin_relays.wav: https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0; prompt: Inside a small spacecraft cabin: a steady soft hiss of cooling fans with electrical relays behind the panels clicking now and then, a quiet tick or clack every second or two, even and constant, no voices, no alarms.; seed 1 (Farm Factory, generated with MOSS-SoundEffect v2.0 (OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d82fbe87fcd5d14e5d100e349c0c3c076d))"
+      }
+    ],
+    "taken_from": "MOSS-SoundEffect v2.0 takes made on this PC's card for score's prologue pages (tools/cloud/moss_sound.py prologue, prologue_moments), chosen and levelled by tools/sound/picker (run.sh auto), each with its waveform picture (score_lib preview/audio.py)",
+    "world": "2099"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "category": [
+      "room"
+    ],
+    "made_by": [
+      "moss"
+    ]
+  },
+  "title": "Cabin relays",
+  "usd": null,
+  "version": 1
+}

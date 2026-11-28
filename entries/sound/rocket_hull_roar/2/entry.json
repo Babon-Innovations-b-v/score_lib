@@ -6,6 +6,11 @@
       "role": "audio",
       "sha256": "467f7ad6fc5ac53398c7056b43a1da89b773a2d0a9a456253be30db924a0cd08"
     },
+    "preview.png": {
+      "bytes": 2122,
+      "role": "picture",
+      "sha256": "b2086e96d6c44899dbd17078c610d1d9756fa3f5e992bc5217459b826b6a29dd"
+    },
     "sound.json": {
       "bytes": 980,
       "role": "record",
@@ -14,12 +19,16 @@
   },
   "id": "rocket_hull_roar",
   "kind": "sound",
-  "picture": null,
-  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "picture": {
+    "file": "preview.png",
+    "made_by": "preview/audio.py",
+    "of": "audio/generated/doors/rocket_hull_roar.ogg"
+  },
   "provenance": {
-    "commit": "209da115d021",
+    "commit": "358cc3f682a1",
     "files_from": {
       "audio/generated/doors/rocket_hull_roar.ogg": "sound/generated/doors/rocket_hull_roar.ogg",
+      "preview.png": "drawn by score_lib preview/audio.py of audio/generated/doors/rocket_hull_roar.ogg",
       "sound.json": "score data/sound/sounds.json brief rocket_hull_roar (its picked take's record)"
     },
     "made_with": [
@@ -28,7 +37,7 @@
         "what": "sound/generated/doors/rocket_hull_roar.ogg: https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0; prompt: A rocket launch heard from inside the crew capsule: an overwhelming deep rumbling roar muffled by the hull, violent crackling vibration that builds and holds.; seed 1 (Farm Factory, generated with MOSS-SoundEffect v2.0 (OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d82fbe87fcd5d14e5d100e349c0c3c076d))"
       }
     ],
-    "taken_from": "MOSS-SoundEffect v2.0 takes made on this PC's card for score's prologue page (tools/cloud/moss_sound.py prologue), chosen and levelled by tools/sound/picker (run.sh auto prologue); each with its sound.json record (files, loops, volume_db, credit) as the picker wrote it",
+    "taken_from": "MOSS-SoundEffect v2.0 takes made on this PC's card for score's prologue pages (tools/cloud/moss_sound.py prologue, prologue_moments), chosen and levelled by tools/sound/picker (run.sh auto), each with its waveform picture (score_lib preview/audio.py)",
     "world": "2099"
   },
   "requires": [],

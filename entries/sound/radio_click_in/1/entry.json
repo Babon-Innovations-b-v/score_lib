@@ -6,6 +6,11 @@
       "role": "audio",
       "sha256": "b0b886ad4021762e8c5e2f592788d9f4b9ae44b99f72611b9385c8ff29afad0e"
     },
+    "preview.png": {
+      "bytes": 1641,
+      "role": "picture",
+      "sha256": "9b021dade624865013c30ddf437a76d7266a1201fb06d0da180cc6a3c26f03c9"
+    },
     "sound.json": {
       "bytes": 873,
       "role": "record",
@@ -14,12 +19,16 @@
   },
   "id": "radio_click_in",
   "kind": "sound",
-  "picture": null,
-  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "picture": {
+    "file": "preview.png",
+    "made_by": "preview/audio.py",
+    "of": "audio/generated/doors/radio_click_in.ogg"
+  },
   "provenance": {
-    "commit": "209da115d021",
+    "commit": "358cc3f682a1",
     "files_from": {
       "audio/generated/doors/radio_click_in.ogg": "sound/generated/doors/radio_click_in.ogg",
+      "preview.png": "drawn by score_lib preview/audio.py of audio/generated/doors/radio_click_in.ogg",
       "sound.json": "score data/sound/sounds.json brief radio_click_in (its picked take's record)"
     },
     "made_with": [
@@ -28,7 +37,7 @@
         "what": "sound/generated/doors/radio_click_in.ogg: https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0; prompt: A short crisp click of a two-way radio push-to-talk button pressed, with a tiny burst of static, very short.; seed 1 (Farm Factory, generated with MOSS-SoundEffect v2.0 (OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d82fbe87fcd5d14e5d100e349c0c3c076d))"
       }
     ],
-    "taken_from": "MOSS-SoundEffect v2.0 takes made on this PC's card for score's prologue page (tools/cloud/moss_sound.py prologue), chosen and levelled by tools/sound/picker (run.sh auto prologue); each with its sound.json record (files, loops, volume_db, credit) as the picker wrote it",
+    "taken_from": "MOSS-SoundEffect v2.0 takes made on this PC's card for score's prologue pages (tools/cloud/moss_sound.py prologue, prologue_moments), chosen and levelled by tools/sound/picker (run.sh auto), each with its waveform picture (score_lib preview/audio.py)",
     "world": "2099"
   },
   "requires": [],

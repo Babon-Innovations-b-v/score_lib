@@ -1,0 +1,58 @@
+{
+  "address": "sound/police_siren@1",
+  "files": {
+    "audio/generated/doors/police_siren.ogg": {
+      "bytes": 163164,
+      "role": "audio",
+      "sha256": "f702371c6c2e5118329aa6ec7fad76dd7e32c88a88e466eedf2b4b9915b914a2"
+    },
+    "preview.png": {
+      "bytes": 2455,
+      "role": "picture",
+      "sha256": "148c02a23cef128946b9c819ed0e03f3a4aa6936887be2f385931e4b3929692f"
+    },
+    "sound.json": {
+      "bytes": 1102,
+      "role": "record",
+      "sha256": "2bc67979c11fb7da2aef148d78f516a9a81938dffefd8304927d35f188e1c1d5"
+    }
+  },
+  "id": "police_siren",
+  "kind": "sound",
+  "picture": {
+    "file": "preview.png",
+    "made_by": "preview/audio.py",
+    "of": "audio/generated/doors/police_siren.ogg"
+  },
+  "provenance": {
+    "commit": "358cc3f682a1",
+    "files_from": {
+      "audio/generated/doors/police_siren.ogg": "sound/generated/doors/police_siren.ogg",
+      "preview.png": "drawn by score_lib preview/audio.py of audio/generated/doors/police_siren.ogg",
+      "sound.json": "score data/sound/sounds.json brief police_siren (its picked take's record)"
+    },
+    "made_with": [
+      {
+        "by": "moss_soundeffect",
+        "what": "sound/generated/doors/police_siren.ogg: https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0; prompt: A police car siren passing at the end of a rainy city street at night: a two-tone electronic siren approaching from a distance, passing and fading away over about twelve seconds, with the hiss of tyres on wet road, no voices.; seed 1 (Farm Factory, generated with MOSS-SoundEffect v2.0 (OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d82fbe87fcd5d14e5d100e349c0c3c076d))"
+      }
+    ],
+    "taken_from": "MOSS-SoundEffect v2.0 takes made on this PC's card for score's prologue pages (tools/cloud/moss_sound.py prologue, prologue_moments), chosen and levelled by tools/sound/picker (run.sh auto), each with its waveform picture (score_lib preview/audio.py)",
+    "world": "2099"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "category": [
+      "shot"
+    ],
+    "made_by": [
+      "moss"
+    ]
+  },
+  "title": "Police siren",
+  "usd": null,
+  "version": 1
+}
