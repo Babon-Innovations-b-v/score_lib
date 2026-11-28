@@ -5,6 +5,11 @@
       "bytes": 2208112,
       "role": "audio",
       "sha256": "5c6e1add7b3b85394602691047db088b4a0ad742a540314c60d350a967cefb1a"
+    },
+    "sound.json": {
+      "bytes": 1048,
+      "role": "record",
+      "sha256": "2744bf954d887972791c75d683d08eea9d5f3b874d13b19a2910c94031cfc82d"
     }
   },
   "id": "launch_pad",
@@ -14,7 +19,8 @@
   "provenance": {
     "commit": "209da115d021",
     "files_from": {
-      "audio/generated/places/launch_pad.wav": "sound/generated/places/launch_pad.wav"
+      "audio/generated/places/launch_pad.wav": "sound/generated/places/launch_pad.wav",
+      "sound.json": "score data/sound/sounds.json brief launch_pad (its picked take's record)"
     },
     "made_with": [
       {
@@ -22,7 +28,7 @@
         "what": "sound/generated/places/launch_pad.wav: https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0; prompt: Night ambience at a rocket launch site heard from a few kilometres away: a distant low drone of venting propellant and pumps, a light wind over open ground, constant and even, no voices and no sirens.; seed 1 (Farm Factory, generated with MOSS-SoundEffect v2.0 (OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d82fbe87fcd5d14e5d100e349c0c3c076d))"
       }
     ],
-    "taken_from": "MOSS-SoundEffect v2.0 takes made on this PC's card for score's prologue page (tools/cloud/moss_sound.py prologue), chosen and levelled by tools/sound/picker (run.sh auto prologue)",
+    "taken_from": "MOSS-SoundEffect v2.0 takes made on this PC's card for score's prologue page (tools/cloud/moss_sound.py prologue), chosen and levelled by tools/sound/picker (run.sh auto prologue); each with its sound.json record (files, loops, volume_db, credit) as the picker wrote it",
     "world": "2099"
   },
   "requires": [],

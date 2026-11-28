@@ -5,6 +5,11 @@
       "bytes": 94215,
       "role": "audio",
       "sha256": "22d12a9b8c3b1c1c3a24c344431e29ac700d19245b9d205518a308345b290af5"
+    },
+    "sound.json": {
+      "bytes": 989,
+      "role": "record",
+      "sha256": "f712bd778baa590c86946c7df2f2a78ea57f932e09e8d8ae8be94985d279d435"
     }
   },
   "id": "tower_klaxon",
@@ -14,7 +19,8 @@
   "provenance": {
     "commit": "209da115d021",
     "files_from": {
-      "audio/generated/doors/tower_klaxon.ogg": "sound/generated/doors/tower_klaxon.ogg"
+      "audio/generated/doors/tower_klaxon.ogg": "sound/generated/doors/tower_klaxon.ogg",
+      "sound.json": "score data/sound/sounds.json brief tower_klaxon (its picked take's record)"
     },
     "made_with": [
       {
@@ -22,7 +28,7 @@
         "what": "sound/generated/doors/tower_klaxon.ogg: https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0; prompt: A loud industrial warning klaxon on a launch tower sounding three long blaring honks with short pauses, echoing over an open concrete pad at night, nothing else.; seed 1 (Farm Factory, generated with MOSS-SoundEffect v2.0 (OpenMOSS-Team/MOSS-SoundEffect-v2.0@e35df4d82fbe87fcd5d14e5d100e349c0c3c076d))"
       }
     ],
-    "taken_from": "MOSS-SoundEffect v2.0 takes made on this PC's card for score's prologue page (tools/cloud/moss_sound.py prologue), chosen and levelled by tools/sound/picker (run.sh auto prologue)",
+    "taken_from": "MOSS-SoundEffect v2.0 takes made on this PC's card for score's prologue page (tools/cloud/moss_sound.py prologue), chosen and levelled by tools/sound/picker (run.sh auto prologue); each with its sound.json record (files, loops, volume_db, credit) as the picker wrote it",
     "world": "2099"
   },
   "requires": [],
