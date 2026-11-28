@@ -1,0 +1,59 @@
+{
+  "address": "model/lroc_tranquillity_plain@1",
+  "files": {
+    "heights.png": {
+      "bytes": 4075818,
+      "role": "texture",
+      "sha256": "3527aec707111a084c9908c6dd47d4c223e8460e1bed8581c73d76d6620473cc"
+    },
+    "terrain.json": {
+      "bytes": 674,
+      "role": "record",
+      "sha256": "181821449144cadbe9d8fcc280235f565c350989a5cf67e25ed7cb132b00b763"
+    },
+    "terrain.usdc": {
+      "bytes": 2490996,
+      "role": "usd",
+      "sha256": "441061ed8101703ed67b6b0e1245ea30d1985896c30ddf7bdbcc45bbe8d4ba55"
+    }
+  },
+  "id": "lroc_tranquillity_plain",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "a684cf670c07e661d3474b43c4f90ad8f1d75ca6",
+    "files_from": {
+      "heights.png": "written by score's place_build relief.height_picture_file from the same window (16 bits in red and green)",
+      "terrain.json": "written by score's take-in of the DTM window (its source, window, posts and the heights picture's range)",
+      "terrain.usdc": "written by score's place_build relief.py from NAC_DTM_APOLLO11_E008N0234.IMG lines 7632-9424, samples 112-1904"
+    },
+    "made_with": [
+      {
+        "by": "lroc",
+        "carried": true,
+        "what": "the DTM's heights"
+      }
+    ],
+    "taken_from": "LROC NAC DTM NAC_DTM_APOLLO11_E008N0234 (PDS archive, public domain; NASA/GSFC/Arizona State University) read by score place_build relief.py; downloaded 2026-11-28",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "category": [
+      "terrain"
+    ],
+    "family": [
+      "heightfield"
+    ],
+    "world": [
+      "moon"
+    ]
+  },
+  "title": "Mare Tranquillitatis plain by Tranquility Base and West crater, 3.6 km (LROC NAC DTM, 2 m posts, public domain)",
+  "usd": null,
+  "version": 1
+}
