@@ -1,5 +1,6 @@
 """Materialise entries into a folder: <root>/score_lib/<kind>/<id>/<version>/<file>, optionally with everything they
 require. A world then opens its stage with that root as its default search path."""
+import hashlib
 import os
 import pathlib
 
@@ -42,9 +43,16 @@ EMPTY = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 def place_file(blobs, sha, target, link):
     """One file into place: an empty file written, a link to a local blob (verify's read-only use) or a checked
-    copy."""
-    if target.exists() or target.is_symlink():
+    copy. A file already there is kept only when it holds `sha`'s bytes: a draft entry taken in again keeps its
+    version and changes its files, so a copy fetched before it is replaced (2099 #161, 2026-11-29: the pad's tower
+    frame, rebuilt with its raised doorways as model/tower_lattice_frame_portal.pad@1, kept its old glTF in the game's
+    places and failed the game's own byte check)."""
+    if target.is_symlink():
         return
+    if target.is_file():
+        if holds(target, sha):
+            return
+        target.unlink()
     if sha == EMPTY:
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(b"")
@@ -54,6 +62,15 @@ def place_file(blobs, sha, target, link):
         os.symlink(blobs.path(sha), target)
         return
     blobs.get(sha, target)
+
+
+def holds(path, sha):
+    """Whether the file at `path` holds the bytes whose sha256 is `sha`."""
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        for block in iter(lambda: stream.read(1 << 20), b""):
+            digest.update(block)
+    return digest.hexdigest() == sha.lower()
 
 
 class MissingFile(KeyError):

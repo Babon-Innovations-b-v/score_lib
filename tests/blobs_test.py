@@ -18,6 +18,8 @@ def a_file(folder, data=b"bytes"):
 
 
 def test_local_put_get_has(tmp_path):
+    """Break: fetch.place_file keeping any file already at its target (a draft entry taken in again keeps its old copy
+    in a game's places), or asking the store again for a file that already holds its bytes."""
     store = LocalBlobStore(tmp_path / "blobs")
     path, sha = a_file(tmp_path)
     assert not store.has(sha)
@@ -27,6 +29,13 @@ def test_local_put_get_has(tmp_path):
     store.get(sha, tmp_path / "out" / "copy.bin")
     assert (tmp_path / "out" / "copy.bin").read_bytes() == b"bytes"
     store.put(sha, path)  # a second put is a no-op
+    from score_lib import fetch
+    placed = tmp_path / "places" / "file.bin"
+    placed.parent.mkdir()
+    placed.write_bytes(b"older bytes")  # a draft's earlier copy: replaced by the bytes its entry now names
+    fetch.place_file(store, sha, placed, link=False)
+    assert placed.read_bytes() == b"bytes"
+    fetch.place_file(NoBlobs(), sha, placed, link=False)  # its own bytes already there: kept, the store not asked
 
 
 def test_local_put_refuses_wrong_sha(tmp_path):
