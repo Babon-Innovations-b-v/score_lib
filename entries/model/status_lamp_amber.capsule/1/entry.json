@@ -1,0 +1,76 @@
+{
+  "address": "model/status_lamp_amber.capsule@1",
+  "files": {
+    "status_lamp_amber.capsule-final.glb": {
+      "bytes": 21060,
+      "role": "gltf",
+      "sha256": "29c7727d21341ae02ebf8d5b381c993d782eb7b0e902fa2b43b7e836eca8272d"
+    },
+    "status_lamp_amber.capsule-hulls.glb": {
+      "bytes": 215040,
+      "role": "gltf",
+      "sha256": "7b0ee413abfd11b4ec782c95925e98188e6bd016cce458aaef009ac5610d506b"
+    },
+    "status_lamp_amber.capsule.json": {
+      "bytes": 1326,
+      "role": "record",
+      "sha256": "290a3aeae8451ffddee31dbe82d22790eb5452eddb40c5d29e05d3f58990bc14"
+    },
+    "status_lamp_amber.capsule.usda": {
+      "bytes": 63407,
+      "role": "usd",
+      "sha256": "dbffb16631881d31845961e5869316973a08b37e41562a2d25d3164757ed3276"
+    }
+  },
+  "id": "status_lamp_amber.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "status_lamp_amber.capsule-final.glb": "made/status_lamp_amber.capsule-final.glb",
+      "status_lamp_amber.capsule-hulls.glb": "made/status_lamp_amber.capsule-hulls.glb",
+      "status_lamp_amber.capsule.json": "made/status_lamp_amber.capsule.json",
+      "status_lamp_amber.capsule.usda": "made/status_lamp_amber.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "status_lamp_amber.capsule: built in code as cockpit_kit's lamp of parts dark, lamp_amber at 0.0126 x 0.005 x 0.0126 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "b16fa42e3e76c340"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "Status lamp amber (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/status_lamp_amber.capsule/1/status_lamp_amber.capsule.usda",
+    "root": "status_lamp_amber.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

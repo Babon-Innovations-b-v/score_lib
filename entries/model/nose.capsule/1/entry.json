@@ -1,0 +1,76 @@
+{
+  "address": "model/nose.capsule@1",
+  "files": {
+    "nose.capsule-final.glb": {
+      "bytes": 76212,
+      "role": "gltf",
+      "sha256": "d62cd0b2493ecefbad7308cf99c4d2dfdf799029f31a59804ec23ea5d407c78a"
+    },
+    "nose.capsule-hulls.glb": {
+      "bytes": 224232,
+      "role": "gltf",
+      "sha256": "508aea89babecb82fbe2d50752af75fc48af2c4003da76a831c8505fdc4a6e60"
+    },
+    "nose.capsule.json": {
+      "bytes": 1238,
+      "role": "record",
+      "sha256": "5d995f7c2473d3de0e91f18d05d915c4d894ecd981ab6d5d4c75af211f8d7951"
+    },
+    "nose.capsule.usda": {
+      "bytes": 179747,
+      "role": "usd",
+      "sha256": "a3d9a55d96e35a895c07f702768c45c5c916fd9d475df8d6469721001f72a2fe"
+    }
+  },
+  "id": "nose.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "nose.capsule-final.glb": "made/nose.capsule-final.glb",
+      "nose.capsule-hulls.glb": "made/nose.capsule-hulls.glb",
+      "nose.capsule.json": "made/nose.capsule.json",
+      "nose.capsule.usda": "made/nose.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "nose.capsule: built in code as cockpit_kit's nose of parts band, hull at 1.9564 x 1.9564 x 0.6495 m (score place_build hardware code), laid as a structure"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "a82b1822fc430c70"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "structure"
+    ]
+  },
+  "title": "Nose (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/nose.capsule/1/nose.capsule.usda",
+    "root": "nose.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

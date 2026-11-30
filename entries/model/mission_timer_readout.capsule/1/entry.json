@@ -1,0 +1,76 @@
+{
+  "address": "model/mission_timer_readout.capsule@1",
+  "files": {
+    "mission_timer_readout.capsule-final.glb": {
+      "bytes": 253340,
+      "role": "gltf",
+      "sha256": "b8e77926ec26579359787bef11a0a7e0559d903e6f2789868a8a46988d33099e"
+    },
+    "mission_timer_readout.capsule-hulls.glb": {
+      "bytes": 32964,
+      "role": "gltf",
+      "sha256": "00a448ab207745d50ec298659ba64648c285a96dc4f9e52c4d890ac90311ad65"
+    },
+    "mission_timer_readout.capsule.json": {
+      "bytes": 1584,
+      "role": "record",
+      "sha256": "5b8197bf0c8a754504ffc14e9dde9ac8e3e749d5d53dd565f75a6c5e9b31c643"
+    },
+    "mission_timer_readout.capsule.usda": {
+      "bytes": 361855,
+      "role": "usd",
+      "sha256": "8e0a879b3dbf442217e5ea4532a1401634de0121040705306d7f3940ff5c27fa"
+    }
+  },
+  "id": "mission_timer_readout.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "mission_timer_readout.capsule-final.glb": "made/mission_timer_readout.capsule-final.glb",
+      "mission_timer_readout.capsule-hulls.glb": "made/mission_timer_readout.capsule-hulls.glb",
+      "mission_timer_readout.capsule.json": "made/mission_timer_readout.capsule.json",
+      "mission_timer_readout.capsule.usda": "made/mission_timer_readout.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "mission_timer_readout.capsule: built in code as cockpit_kit's readout of parts dark, lamp_green, metal at 0.076 x 0.004 x 0.032 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "6abedb164eb7c7f6"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "Mission timer readout (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/mission_timer_readout.capsule/1/mission_timer_readout.capsule.usda",
+    "root": "mission_timer_readout.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

@@ -1,0 +1,76 @@
+{
+  "address": "model/ceiling_pad.capsule@1",
+  "files": {
+    "ceiling_pad.capsule-final.glb": {
+      "bytes": 341988,
+      "role": "gltf",
+      "sha256": "4527722cdd796de75e8ecd79c56f8f2aa55a419dfe8cc08a09ab96ff110e976c"
+    },
+    "ceiling_pad.capsule-hulls.glb": {
+      "bytes": 80868,
+      "role": "gltf",
+      "sha256": "4a5537017fc8ea67ffa6b96f81c08cc0b8afb88f77e04b2ebe2afcf06949925f"
+    },
+    "ceiling_pad.capsule.json": {
+      "bytes": 1695,
+      "role": "record",
+      "sha256": "fed03f665b6803daff8e84ff3056884aa7c17981ad09300cddf77b9816e0a3c0"
+    },
+    "ceiling_pad.capsule.usda": {
+      "bytes": 723842,
+      "role": "usd",
+      "sha256": "3067a4b667ea3d6b857f12203a1e4ed2d7ec6312fd6def03683bcbc95ab22e9c"
+    }
+  },
+  "id": "ceiling_pad.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "ceiling_pad.capsule-final.glb": "made/ceiling_pad.capsule-final.glb",
+      "ceiling_pad.capsule-hulls.glb": "made/ceiling_pad.capsule-hulls.glb",
+      "ceiling_pad.capsule.json": "made/ceiling_pad.capsule.json",
+      "ceiling_pad.capsule.usda": "made/ceiling_pad.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "ceiling_pad.capsule: built in code as cabin_shell's cabin_ceiling of parts back, fastener, frame, panel at 1.2913 x 1.2913 x 0.0642 m (score place_build hardware code), laid as a structure"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "944b3066d53e6077"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "structure"
+    ]
+  },
+  "title": "Ceiling pad (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/ceiling_pad.capsule/1/ceiling_pad.capsule.usda",
+    "root": "ceiling_pad.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

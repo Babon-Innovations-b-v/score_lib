@@ -1,0 +1,76 @@
+{
+  "address": "model/hatch_door.capsule@1",
+  "files": {
+    "hatch_door.capsule-final.glb": {
+      "bytes": 145096,
+      "role": "gltf",
+      "sha256": "8b4292b328cfe00f6eeca3f36d13dcd1e66d54551fceaf6b7e39369cf0f7c50e"
+    },
+    "hatch_door.capsule-hulls.glb": {
+      "bytes": 63068,
+      "role": "gltf",
+      "sha256": "b76eae0dcfbf5153fd0cf14fbfd4bacdf7b75b53ef88e48d441c2343aa28addf"
+    },
+    "hatch_door.capsule.json": {
+      "bytes": 1643,
+      "role": "record",
+      "sha256": "b83a875cbf036baf4c471a858ebcddec0b6ba7b1c2ff37ffc9ddc3f4bd320e85"
+    },
+    "hatch_door.capsule.usda": {
+      "bytes": 317232,
+      "role": "usd",
+      "sha256": "8f484f3df8f1a6e79fb6fda51efe9352f0d7bbeca3936e7a579b87e5bc659553"
+    }
+  },
+  "id": "hatch_door.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "hatch_door.capsule-final.glb": "made/hatch_door.capsule-final.glb",
+      "hatch_door.capsule-hulls.glb": "made/hatch_door.capsule-hulls.glb",
+      "hatch_door.capsule.json": "made/hatch_door.capsule.json",
+      "hatch_door.capsule.usda": "made/hatch_door.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "hatch_door.capsule: built in code as cabin_shell's hatch_door of parts glass, handle, leaf, rim at 0.77 x 0.111 x 1.21 m (score place_build hardware code), laid as a door"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "7ed45c938a3cc421"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "door"
+    ]
+  },
+  "title": "Hatch door (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/hatch_door.capsule/1/hatch_door.capsule.usda",
+    "root": "hatch_door.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

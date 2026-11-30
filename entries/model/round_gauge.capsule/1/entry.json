@@ -1,0 +1,76 @@
+{
+  "address": "model/round_gauge.capsule@1",
+  "files": {
+    "round_gauge.capsule-final.glb": {
+      "bytes": 50548,
+      "role": "gltf",
+      "sha256": "b34726480142dae1865592c8db3b1d71e9d5020e3531367b1b25f013ce6c0f03"
+    },
+    "round_gauge.capsule-hulls.glb": {
+      "bytes": 63308,
+      "role": "gltf",
+      "sha256": "07c93d9d7193b3f46e8f30878896a188085a09d9b9dc6a8f5abb642953b7404e"
+    },
+    "round_gauge.capsule.json": {
+      "bytes": 1671,
+      "role": "record",
+      "sha256": "26dec739cf90f31823ac425a43beba817f17f411f4f2bf4911a847456301aea6"
+    },
+    "round_gauge.capsule.usda": {
+      "bytes": 93749,
+      "role": "usd",
+      "sha256": "3a0ac5f81f84f6062a510d7e569b58519953a7f990c2cac53b94aa60af9e9716"
+    }
+  },
+  "id": "round_gauge.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "round_gauge.capsule-final.glb": "made/round_gauge.capsule-final.glb",
+      "round_gauge.capsule-hulls.glb": "made/round_gauge.capsule-hulls.glb",
+      "round_gauge.capsule.json": "made/round_gauge.capsule.json",
+      "round_gauge.capsule.usda": "made/round_gauge.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "round_gauge.capsule: built in code as cabin_shell's gauge of parts bezel, dial, fastener, frame at 0.06 x 0.035 x 0.06 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "1260c275b91b24fc"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "Round gauge (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/round_gauge.capsule/1/round_gauge.capsule.usda",
+    "root": "round_gauge.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

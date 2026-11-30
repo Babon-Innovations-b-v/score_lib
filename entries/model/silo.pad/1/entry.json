@@ -1,0 +1,76 @@
+{
+  "address": "model/silo.pad@1",
+  "files": {
+    "silo.pad-final.glb": {
+      "bytes": 191084,
+      "role": "gltf",
+      "sha256": "97cc4e38da9f782b5e647c195bea6efdd2e31fb06a53f12e7ce96b795ce94023"
+    },
+    "silo.pad-hulls.glb": {
+      "bytes": 68612,
+      "role": "gltf",
+      "sha256": "5c5104d58cbfb92d1345db55ca5f1a46980e36242f959cf1220525b6b0dad468"
+    },
+    "silo.pad.json": {
+      "bytes": 1640,
+      "role": "record",
+      "sha256": "315320518712d2b3208ff1b572e8a6b2bdf03b17c57a5fa4cfd0507d17044b96"
+    },
+    "silo.pad.usda": {
+      "bytes": 140143,
+      "role": "usd",
+      "sha256": "41a417a363884543c4e330a75525feb86c97f9decdd19ec6f05c4b39405bb6a5"
+    }
+  },
+  "id": "silo.pad",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "silo.pad-final.glb": "made/silo.pad-final.glb",
+      "silo.pad-hulls.glb": "made/silo.pad-hulls.glb",
+      "silo.pad.json": "made/silo.pad.json",
+      "silo.pad.usda": "made/silo.pad.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "silo.pad: built in code as dome's dome of parts base, deck, ribs, shell at 12.8 x 12.8 x 72 m (score place_build hardware code), laid as a fixed"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "56a897cc75740cff"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "fixed"
+    ]
+  },
+  "title": "Silo (built, pad)",
+  "usd": {
+    "default_prim": "/dome",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/silo.pad/1/silo.pad.usda",
+    "root": "silo.pad.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

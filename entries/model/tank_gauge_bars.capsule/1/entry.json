@@ -1,0 +1,76 @@
+{
+  "address": "model/tank_gauge_bars.capsule@1",
+  "files": {
+    "tank_gauge_bars.capsule-final.glb": {
+      "bytes": 44520,
+      "role": "gltf",
+      "sha256": "08412ae2e966430cb8d5f2ccc0f9fc5b6ea8fe77e93e602fcc06f230803d3801"
+    },
+    "tank_gauge_bars.capsule-hulls.glb": {
+      "bytes": 10336,
+      "role": "gltf",
+      "sha256": "115199ff6fd0dc7d4f22594f9c6f19da8395624e440bd79b5a2429f166dab2dd"
+    },
+    "tank_gauge_bars.capsule.json": {
+      "bytes": 1328,
+      "role": "record",
+      "sha256": "0560825c6541eb78ec86821017019f1c3ffe9c75a274a9e60cc9f03143903d17"
+    },
+    "tank_gauge_bars.capsule.usda": {
+      "bytes": 59460,
+      "role": "usd",
+      "sha256": "ec25c74cf52a6b90ed18c1629e7129c4c5860bafcf478a97d99654184b9fa822"
+    }
+  },
+  "id": "tank_gauge_bars.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "tank_gauge_bars.capsule-final.glb": "made/tank_gauge_bars.capsule-final.glb",
+      "tank_gauge_bars.capsule-hulls.glb": "made/tank_gauge_bars.capsule-hulls.glb",
+      "tank_gauge_bars.capsule.json": "made/tank_gauge_bars.capsule.json",
+      "tank_gauge_bars.capsule.usda": "made/tank_gauge_bars.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "tank_gauge_bars.capsule: built in code as cockpit_kit's bars of parts dark, lamp_green at 0.04 x 0.0048 x 0.1 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "5ff6e59a541a51f5"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "Tank gauge bars (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/tank_gauge_bars.capsule/1/tank_gauge_bars.capsule.usda",
+    "root": "tank_gauge_bars.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

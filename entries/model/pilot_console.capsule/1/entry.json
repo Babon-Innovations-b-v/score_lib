@@ -1,0 +1,76 @@
+{
+  "address": "model/pilot_console.capsule@1",
+  "files": {
+    "pilot_console.capsule-final.glb": {
+      "bytes": 1967140,
+      "role": "gltf",
+      "sha256": "bbdd3a270ddd53b956be7a08632412c0f1aa83830801a306898c33490c96e310"
+    },
+    "pilot_console.capsule-hulls.glb": {
+      "bytes": 26664,
+      "role": "gltf",
+      "sha256": "e0221a05500da03ea3df7ace5358984c618fbb97880eca9d8e28fd06ca079984"
+    },
+    "pilot_console.capsule.json": {
+      "bytes": 2724,
+      "role": "record",
+      "sha256": "8338f88744b7fd194a8f7a8cfab83f873568e93715fafe42c228dbbc88c35067"
+    },
+    "pilot_console.capsule.usda": {
+      "bytes": 2917112,
+      "role": "usd",
+      "sha256": "bf80589792d55f79fa834f5f0de212fc5f4c6570887393b229f8bebcc7e7e22c"
+    }
+  },
+  "id": "pilot_console.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "pilot_console.capsule-final.glb": "made/pilot_console.capsule-final.glb",
+      "pilot_console.capsule-hulls.glb": "made/pilot_console.capsule-hulls.glb",
+      "pilot_console.capsule.json": "made/pilot_console.capsule.json",
+      "pilot_console.capsule.usda": "made/pilot_console.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "pilot_console.capsule: built in code as cabin_shell's console_desk of parts body, bolt, dark, deck, ink, lip, metal, plate, vent at 1.0152 x 0.3164 x 0.6248 m (score place_build hardware code), laid as a fixed"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "a73db33a847c118a"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "fixed"
+    ]
+  },
+  "title": "Pilot console (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/pilot_console.capsule/1/pilot_console.capsule.usda",
+    "root": "pilot_console.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

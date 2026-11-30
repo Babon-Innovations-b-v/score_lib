@@ -1,0 +1,76 @@
+{
+  "address": "model/screen_display.capsule@1",
+  "files": {
+    "screen_display.capsule-final.glb": {
+      "bytes": 48588,
+      "role": "gltf",
+      "sha256": "45256e4845f1bf756d2b6417eafb55358ffec5979f1f0c404fcb1b899dfd1400"
+    },
+    "screen_display.capsule-hulls.glb": {
+      "bytes": 81708,
+      "role": "gltf",
+      "sha256": "0e45280f208804c2a1277bfcf9f340199f8d4605b73fa82ab1b99efab2a6df79"
+    },
+    "screen_display.capsule.json": {
+      "bytes": 1761,
+      "role": "record",
+      "sha256": "5ea49307187fc2ad3ed90591accffc7d19e9e7ce92e842c976e40ab4e27ad26a"
+    },
+    "screen_display.capsule.usda": {
+      "bytes": 77062,
+      "role": "usd",
+      "sha256": "5fa98706ff00fd517a96de405f684c7b38b0452a2349cc3ca4267dc8eb5e4f71"
+    }
+  },
+  "id": "screen_display.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "screen_display.capsule-final.glb": "made/screen_display.capsule-final.glb",
+      "screen_display.capsule-hulls.glb": "made/screen_display.capsule-hulls.glb",
+      "screen_display.capsule.json": "made/screen_display.capsule.json",
+      "screen_display.capsule.usda": "made/screen_display.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "screen_display.capsule: built in code as cabin_shell's display of parts bezel, fastener, frame, glass_dark at 0.135 x 0.0478 x 0.115 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "0c54da7299c5daee"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "Screen display (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/screen_display.capsule/1/screen_display.capsule.usda",
+    "root": "screen_display.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

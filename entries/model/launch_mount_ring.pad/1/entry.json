@@ -1,0 +1,76 @@
+{
+  "address": "model/launch_mount_ring.pad@1",
+  "files": {
+    "launch_mount_ring.pad-final.glb": {
+      "bytes": 161528,
+      "role": "gltf",
+      "sha256": "5a7fd9fd4074fce8deccf40fb3d9e0a3e870759bb2cc17cba017ba48e8484b74"
+    },
+    "launch_mount_ring.pad-hulls.glb": {
+      "bytes": 325732,
+      "role": "gltf",
+      "sha256": "9880013cbc51938b1f851fe5a868d2314c2c70fc6a4b8442151a2428a51ab7fa"
+    },
+    "launch_mount_ring.pad.json": {
+      "bytes": 1694,
+      "role": "record",
+      "sha256": "49247a2577aa72664e43783ee44cd0d7d3b000d10fe40447bd01c0fd0734cb6b"
+    },
+    "launch_mount_ring.pad.usda": {
+      "bytes": 311738,
+      "role": "usd",
+      "sha256": "671e3feeb96bd56537576ec3e32e84d79f6eb53ff78757199a0e76917e7e51b7"
+    }
+  },
+  "id": "launch_mount_ring.pad",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "launch_mount_ring.pad-final.glb": "made/launch_mount_ring.pad-final.glb",
+      "launch_mount_ring.pad-hulls.glb": "made/launch_mount_ring.pad-hulls.glb",
+      "launch_mount_ring.pad.json": "made/launch_mount_ring.pad.json",
+      "launch_mount_ring.pad.usda": "made/launch_mount_ring.pad.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "launch_mount_ring.pad: built in code as launch_kit's launch_ring of parts clamp, leg, plinth, ring at 18.4 x 18.4 x 6 m (score place_build hardware code), laid as a structure"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "0ec3b0860dcd23db"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "structure"
+    ]
+  },
+  "title": "Launch mount ring (built, pad)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/launch_mount_ring.pad/1/launch_mount_ring.pad.usda",
+    "root": "launch_mount_ring.pad.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

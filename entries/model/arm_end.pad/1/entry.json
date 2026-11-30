@@ -1,0 +1,76 @@
+{
+  "address": "model/arm_end.pad@1",
+  "files": {
+    "arm_end.pad-final.glb": {
+      "bytes": 60184,
+      "role": "gltf",
+      "sha256": "643acb7751ee60b05c7274d8a159cfaa542bb6cccabbac768428c8d496a2869f"
+    },
+    "arm_end.pad-hulls.glb": {
+      "bytes": 7204,
+      "role": "gltf",
+      "sha256": "52521843505da4281922e079ebfeee3b8074dc51a80673ea7e816aeb2694d249"
+    },
+    "arm_end.pad.json": {
+      "bytes": 4602,
+      "role": "record",
+      "sha256": "fa340fcd077028f21fb46dcb5a06939a009ca6a9e791166928e4326d6dc9ca22"
+    },
+    "arm_end.pad.usda": {
+      "bytes": 99697,
+      "role": "usd",
+      "sha256": "29bf31ffb813d854aced6d971f7bdfca61e1b9ce1b21405eac5be9fef8289605"
+    }
+  },
+  "id": "arm_end.pad",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "arm_end.pad-final.glb": "made/arm_end.pad-final.glb",
+      "arm_end.pad-hulls.glb": "made/arm_end.pad-hulls.glb",
+      "arm_end.pad.json": "made/arm_end.pad.json",
+      "arm_end.pad.usda": "made/arm_end.pad.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "arm_end.pad: built in code as launch_kit's door_wall of parts frame at 2.4 x 0.1 x 2.6 m (score place_build hardware code), laid as a structure"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "95e895433c40a27f"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "structure"
+    ]
+  },
+  "title": "Arm end (built, pad)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/arm_end.pad/1/arm_end.pad.usda",
+    "root": "arm_end.pad.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

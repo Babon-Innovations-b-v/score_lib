@@ -1,0 +1,76 @@
+{
+  "address": "model/lining_100.capsule@1",
+  "files": {
+    "lining_100.capsule-final.glb": {
+      "bytes": 484288,
+      "role": "gltf",
+      "sha256": "c5891f3edf052eb0b527f05d220bb5915b8cb0fd32b74485faa89c04e503689c"
+    },
+    "lining_100.capsule-hulls.glb": {
+      "bytes": 30952,
+      "role": "gltf",
+      "sha256": "e5ebd391b3db15bb5a81462db7411a67ab7dd9b280b21e8a0c4e72dbb8759d89"
+    },
+    "lining_100.capsule.json": {
+      "bytes": 2273,
+      "role": "record",
+      "sha256": "092180e86e40ca6efdf32f6f522fd8e08689435cc0dc63d25e5d739fadb5b488"
+    },
+    "lining_100.capsule.usda": {
+      "bytes": 1916450,
+      "role": "usd",
+      "sha256": "e6fe028f5bf44860c4710af94336618fe4a9e31f5177c0ab9ebee7c38d0ac793"
+    }
+  },
+  "id": "lining_100.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "lining_100.capsule-final.glb": "made/lining_100.capsule-final.glb",
+      "lining_100.capsule-hulls.glb": "made/lining_100.capsule-hulls.glb",
+      "lining_100.capsule.json": "made/lining_100.capsule.json",
+      "lining_100.capsule.usda": "made/lining_100.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "lining_100.capsule: built in code as cabin_shell's cabin_wall of parts back, fastener, frame, panel, rib at 0.5613 x 0.6208 x 1.8053 m (score place_build hardware code), laid as a structure"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "11d8927a09bca180"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "structure"
+    ]
+  },
+  "title": "Lining 100 (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/lining_100.capsule/1/lining_100.capsule.usda",
+    "root": "lining_100.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

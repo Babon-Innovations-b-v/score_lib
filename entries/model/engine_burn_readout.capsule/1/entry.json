@@ -1,0 +1,76 @@
+{
+  "address": "model/engine_burn_readout.capsule@1",
+  "files": {
+    "engine_burn_readout.capsule-final.glb": {
+      "bytes": 41340,
+      "role": "gltf",
+      "sha256": "4f98d138cbd1fe8909335acbf3a695b8df06478382bffa512f261924ceeef35b"
+    },
+    "engine_burn_readout.capsule-hulls.glb": {
+      "bytes": 64992,
+      "role": "gltf",
+      "sha256": "413eb10f8bf4ea10057d3dc9d3fe94be4c9c7e70cf5b47c512ae4c71478d6607"
+    },
+    "engine_burn_readout.capsule.json": {
+      "bytes": 1788,
+      "role": "record",
+      "sha256": "5501b31e01cca956ef78c6fb7e33c79d08fec68e64e63284e4fe8690047e313b"
+    },
+    "engine_burn_readout.capsule.usda": {
+      "bytes": 62710,
+      "role": "usd",
+      "sha256": "bc0739ff115b870e10e8d9e3282bf70b8f0f2627b68c0954f1127eeba2015618"
+    }
+  },
+  "id": "engine_burn_readout.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "engine_burn_readout.capsule-final.glb": "made/engine_burn_readout.capsule-final.glb",
+      "engine_burn_readout.capsule-hulls.glb": "made/engine_burn_readout.capsule-hulls.glb",
+      "engine_burn_readout.capsule.json": "made/engine_burn_readout.capsule.json",
+      "engine_burn_readout.capsule.usda": "made/engine_burn_readout.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "engine_burn_readout.capsule: built in code as cabin_shell's display of parts bezel, dark, fastener, frame at 0.13 x 0.0378 x 0.05 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "93c59b6876d7c1fb"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "Engine burn readout (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/engine_burn_readout.capsule/1/engine_burn_readout.capsule.usda",
+    "root": "engine_burn_readout.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

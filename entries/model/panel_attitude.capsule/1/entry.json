@@ -1,0 +1,76 @@
+{
+  "address": "model/panel_attitude.capsule@1",
+  "files": {
+    "panel_attitude.capsule-final.glb": {
+      "bytes": 93328,
+      "role": "gltf",
+      "sha256": "9e9165214d4da560fd4935ebf746b20ef43caf780b7243bc591434fcaa88de59"
+    },
+    "panel_attitude.capsule-hulls.glb": {
+      "bytes": 205384,
+      "role": "gltf",
+      "sha256": "36444b7c9b5add826804d49ed3917a7be7cd69577f394cde537a303c90d1c2ef"
+    },
+    "panel_attitude.capsule.json": {
+      "bytes": 2388,
+      "role": "record",
+      "sha256": "a2485441854ac1cc3a05e68379d2fc317bb88021f3b928c2db5931dfa7b59f33"
+    },
+    "panel_attitude.capsule.usda": {
+      "bytes": 266046,
+      "role": "usd",
+      "sha256": "f4a0d6932eb318865098352a47245dbcb7be1c275431b69e1da8c8a1c63ec885"
+    }
+  },
+  "id": "panel_attitude.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "panel_attitude.capsule-final.glb": "made/panel_attitude.capsule-final.glb",
+      "panel_attitude.capsule-hulls.glb": "made/panel_attitude.capsule-hulls.glb",
+      "panel_attitude.capsule.json": "made/panel_attitude.capsule.json",
+      "panel_attitude.capsule.usda": "made/panel_attitude.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "panel_attitude.capsule: built in code as cabin_shell's attitude_ball of parts ball_ground, ball_sky, bezel, fastener, frame, marker, plate at 0.16 x 0.1263 x 0.16 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "bbd6a6b2739cbff3"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "Panel attitude (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/panel_attitude.capsule/1/panel_attitude.capsule.usda",
+    "root": "panel_attitude.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

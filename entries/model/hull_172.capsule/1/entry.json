@@ -1,0 +1,76 @@
+{
+  "address": "model/hull_172.capsule@1",
+  "files": {
+    "hull_172.capsule-final.glb": {
+      "bytes": 102628,
+      "role": "gltf",
+      "sha256": "aadce7b031b93d929a6f5fa9a7df18970263d588df6b4bbfde1c832760de41c7"
+    },
+    "hull_172.capsule-hulls.glb": {
+      "bytes": 23352,
+      "role": "gltf",
+      "sha256": "81ad6096ff7f6f4ba3101575425cf0fdb9eae7b93ac29133a4b30f83b4cf3387"
+    },
+    "hull_172.capsule.json": {
+      "bytes": 1700,
+      "role": "record",
+      "sha256": "86daca05f13a97e38533633f09d3a6004c8533be6ca7be1bf0e1932e992c42c0"
+    },
+    "hull_172.capsule.usda": {
+      "bytes": 413116,
+      "role": "usd",
+      "sha256": "7464d6622a2096ce16d956a1e733e60ab6bcc411a2b4cba2b59cbac751321448"
+    }
+  },
+  "id": "hull_172.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "hull_172.capsule-final.glb": "made/hull_172.capsule-final.glb",
+      "hull_172.capsule-hulls.glb": "made/hull_172.capsule-hulls.glb",
+      "hull_172.capsule.json": "made/hull_172.capsule.json",
+      "hull_172.capsule.usda": "made/hull_172.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "hull_172.capsule: built in code as cockpit_kit's hull of parts band, edge, hull at 0.6399 x 0.6497 x 2.55 m (score place_build hardware code), laid as a structure"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "e84e2ed51e92d96a"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "structure"
+    ]
+  },
+  "title": "Hull 172 (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/hull_172.capsule/1/hull_172.capsule.usda",
+    "root": "hull_172.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

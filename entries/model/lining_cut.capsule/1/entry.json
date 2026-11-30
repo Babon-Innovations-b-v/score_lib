@@ -1,0 +1,76 @@
+{
+  "address": "model/lining_cut.capsule@1",
+  "files": {
+    "lining_cut.capsule-final.glb": {
+      "bytes": 2348200,
+      "role": "gltf",
+      "sha256": "89a577a10f2ea7035c4421c2a8397fdeea36b050aa725b57b2664a04b82b0eed"
+    },
+    "lining_cut.capsule-hulls.glb": {
+      "bytes": 80720,
+      "role": "gltf",
+      "sha256": "ea851f156d5f961468e33461ce6f50cee9365e84997ff442a41f366805a855d1"
+    },
+    "lining_cut.capsule.json": {
+      "bytes": 2224,
+      "role": "record",
+      "sha256": "99505fd087be9fd99a839e2f7773a63894732ffa11e49fb804754335a9554291"
+    },
+    "lining_cut.capsule.usda": {
+      "bytes": 9284199,
+      "role": "usd",
+      "sha256": "9be1009932bac123b451733573b0d3843291c3fb1a66a57d4a7b2f20dc8bf20a"
+    }
+  },
+  "id": "lining_cut.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "3f080886b3698ed1d314673948b76470235bb8fa",
+    "files_from": {
+      "lining_cut.capsule-final.glb": "made/lining_cut.capsule-final.glb",
+      "lining_cut.capsule-hulls.glb": "made/lining_cut.capsule-hulls.glb",
+      "lining_cut.capsule.json": "made/lining_cut.capsule.json",
+      "lining_cut.capsule.usda": "made/lining_cut.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "lining_cut.capsule: built in code as cabin_shell's cabin_wall of parts back, fastener, frame, panel, rib at 1.9157 x 0.8539 x 1.9783 m (score place_build hardware code), laid as a structure"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "9897685f36ffa53c"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "structure"
+    ]
+  },
+  "title": "Lining cut (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/lining_cut.capsule/1/lining_cut.capsule.usda",
+    "root": "lining_cut.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}
