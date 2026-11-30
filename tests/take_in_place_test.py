@@ -150,7 +150,7 @@ def place_folder(root, folder):
     shutil.copytree(folder / "copied/score_lib", folder / "assets")
     shutil.rmtree(folder / "copied")
     write(folder, {"scene.usda": SCENE.encode(), "place.json": json.dumps({"place": "yard"}).encode(),
-                   "palette.json": b'{"tokens": {}}', "script.json": b'{"place": "yard", "steps": []}',
+                   "palette.json": b'{"tokens": {}}', "script.json": b'{"place": "yard", "steps": []}', "plan.json": b'{"place": "yard"}',
                    "suite.json": b'{"pass": true, "failures": []}', "concept.png": png((10, 20, 30)), "render.png": png((30, 20, 10)),
                    "review/sheet.jpg": b"\xff\xd8 a sheet", "viewer.glb": b"glTF the viewer",
                    "package/scene.json": b'{"format": "score.scene"}', "package/objects/crate.bin": b"\0" * 12,
@@ -175,8 +175,8 @@ def test_a_place_keeps_its_own_files_points_at_the_library_and_opens_fetched(tmp
     walkers sublayer is not kept, so verify and the fetched stage fail); take_in_place.kept_parts: a draft package beside a
     piece list refused, or kept (the yard with its piece list is refused, or keeps its preview); carried_package: never
     carrying (place/yard@3 holds no package although its scene is @2's); piece_list_problems: a library piece's digest
-    or a made file's sha256 left unchecked (the stale lamp or the changed slab is taken in); NAMED: drop script.json
-    or suite.json (the version keeps no build script or suite record)."""
+    or a made file's sha256 left unchecked (the stale lamp or the changed slab is taken in); NAMED: drop script.json,
+    plan.json or suite.json (the version keeps no build script, its plan or suite record)."""
     root = tmp_path / "library"
     (root / "entries").mkdir(parents=True)
     shutil.copyfile(LIBRARY / "LICENSE", root / "LICENSE")
@@ -197,7 +197,8 @@ def test_a_place_keeps_its_own_files_points_at_the_library_and_opens_fetched(tmp
         "scene.usda": "usd", "concept.png": "concept", "render.png": "render", "review/sheet.jpg": "review",
         "viewer.glb": "viewer", "package/scene.json": "package", "package/objects/crate.gltf": "package",
         "palette.json": "record"}, roles
-    assert roles["script.json"] == roles["suite.json"] == "record", roles  # the build script and suite kept (score #246)
+    assert roles["script.json"] == roles["suite.json"] == roles["plan.json"] == "record", roles  # the build script, the
+    # plan it takes in and the suite kept (score #246, #250)
     assert record["requires"] == ["kit/crate@1", "model/lamp@1", "surface/steel@1"], record["requires"]
     assert record["provenance"]["commit"] == "a" * 40 and "algorithm/dome_shell" in record["provenance"]["lays"]
     assert record["usd"]["default_prim"] == "/yard" and record["picture"]["file"] == "render.png"
