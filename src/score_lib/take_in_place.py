@@ -10,7 +10,8 @@ The entry keeps:
   (`score_lib/<kind>/<id>/<version>/<file>`), so the library's bytes are never copied again;
 - every own file under `assets/` and under `layers/` (the place's own layers its scene sublayers, such as its
   walkers at `layers/walkers/`) at its own path (an own USD layer's paths into library copies pointed so too);
-- the records `place.json`, `objects.json`, `palette.json` (the place's surface library) and `check.json`, and,
+- the records `place.json`, `objects.json`, `palette.json` (the place's surface library), `check.json`, the
+  version's build script `script.json` and its suite 1 record `suite.json` (score #246), and,
   when present, `concept.png` (role concept), the final render `render.png` (render, the entry's picture), the
   review sheet `review/sheet.jpg` (review), the viewer GLB `viewer.glb` (viewer) and the scene package
   `package/` (scene.json and objects/*.gltf, role package), each by take_in.role_of.
@@ -47,7 +48,8 @@ from score_lib.admission import NotAdmitted, Sources, made_by
 from score_lib.blobs import file_sha256, put_all
 from score_lib.rewrite import asset_paths, export, info, local, open_copy, rewrite
 
-NAMED = ("scene.usda", "place.json", "objects.json", "palette.json", "check.json", "concept.png", "render.png",
+NAMED = ("scene.usda", "place.json", "objects.json", "palette.json", "check.json", "script.json", "suite.json",
+         "concept.png", "render.png",
          "review/sheet.jpg", "viewer.glb")
 SCENE = "scene.usda"
 ASSETS = "assets/"
