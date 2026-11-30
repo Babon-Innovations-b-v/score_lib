@@ -1,0 +1,76 @@
+{
+  "address": "model/arm_side_head.pad@1",
+  "files": {
+    "arm_side_head.pad-final.glb": {
+      "bytes": 5156,
+      "role": "gltf",
+      "sha256": "2bedf4fe698e64d745b0f1561ddb1bc885a19eeab986d6479299b3e8216290e3"
+    },
+    "arm_side_head.pad-hulls.glb": {
+      "bytes": 1548,
+      "role": "gltf",
+      "sha256": "bd974c5f59a0fc972506fa107929584b80d4e94a6c157d476a73dca721ff56ea"
+    },
+    "arm_side_head.pad.json": {
+      "bytes": 1149,
+      "role": "record",
+      "sha256": "c097b7b3932e5ffaf8a04b84883b5d81bbceaef827cee98a9f8ca2ce4a0352e4"
+    },
+    "arm_side_head.pad.usda": {
+      "bytes": 2915,
+      "role": "usd",
+      "sha256": "be9dfddde796ad1e09dff0396a88518b17d1b2850cfa4b20cf6e4fcd0dc5be1d"
+    }
+  },
+  "id": "arm_side_head.pad",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "c00228a056a9704035cf2d68c5c5d650f2bf2f46",
+    "files_from": {
+      "arm_side_head.pad-final.glb": "made/arm_side_head.pad-final.glb",
+      "arm_side_head.pad-hulls.glb": "made/arm_side_head.pad-hulls.glb",
+      "arm_side_head.pad.json": "made/arm_side_head.pad.json",
+      "arm_side_head.pad.usda": "made/arm_side_head.pad.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "arm_side_head.pad: built in code as blocks's blocks of parts head at 9.5 x 0.04 x 0.24 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "f546db3dcab514be"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "Arm side head (built, pad)",
+  "usd": {
+    "default_prim": "/blocks",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/arm_side_head.pad/1/arm_side_head.pad.usda",
+    "root": "arm_side_head.pad.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

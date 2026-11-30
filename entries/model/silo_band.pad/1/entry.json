@@ -1,0 +1,76 @@
+{
+  "address": "model/silo_band.pad@1",
+  "files": {
+    "silo_band.pad-final.glb": {
+      "bytes": 24216,
+      "role": "gltf",
+      "sha256": "a8a0c032a17e9868299ac25524bf59d16b808119d75e6b05d9e763dcdc461568"
+    },
+    "silo_band.pad-hulls.glb": {
+      "bytes": 4832,
+      "role": "gltf",
+      "sha256": "52f15ee2687557aec69aa056b3f08928885e7fa534ebd697deb95096e104c3ed"
+    },
+    "silo_band.pad.json": {
+      "bytes": 1613,
+      "role": "record",
+      "sha256": "3a21d0b7aea27a2fb9a3a3df237d14ec4e48aab2e20d571b211c5f240f9ca4b0"
+    },
+    "silo_band.pad.usda": {
+      "bytes": 10029,
+      "role": "usd",
+      "sha256": "ff5ce0c7be42446706cabe3121c6228dd8f5b52766333471b7f4b7e6060b5320"
+    }
+  },
+  "id": "silo_band.pad",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "c00228a056a9704035cf2d68c5c5d650f2bf2f46",
+    "files_from": {
+      "silo_band.pad-final.glb": "made/silo_band.pad-final.glb",
+      "silo_band.pad-hulls.glb": "made/silo_band.pad-hulls.glb",
+      "silo_band.pad.json": "made/silo_band.pad.json",
+      "silo_band.pad.usda": "made/silo_band.pad.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "silo_band.pad: built in code as blocks's blocks of parts band at 0.12 x 1.132 x 60.3 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "3529f115c28d595c"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "Silo band (built, pad)",
+  "usd": {
+    "default_prim": "/blocks",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/silo_band.pad/1/silo_band.pad.usda",
+    "root": "silo_band.pad.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}
