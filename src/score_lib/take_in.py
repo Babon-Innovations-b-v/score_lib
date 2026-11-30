@@ -10,7 +10,9 @@ The list is one JSON file:
                   "files": {"<name in the entry>": {"path": "<local file>", "from": "<its name where it came from>"}},
                   "made_with": [{"what": "<part>", "source": "<a sources.toml id or credit text>",
                                  "carried": true when the source's own bytes are copied in}],
-                  "tags": {<optional tags, {name: [values]}>},
+                  "tags": {<optional tags, {name: [values]}>; a model's `role` (one of MODEL_ROLES, the role score
+                           lays it as) with, for a model with no USD file of its own to state it in, its reason
+                           `role_why`},
                   "picture": {"file": "<one of its files, a .png or .jpg>", "made_by": "<the tool that drew it>",
                               "of": "<the file it shows>"} when it brings its own preview picture}],
      "contributor": {"handle": "<GitHub handle>", "claim": "<own work, or the source and its terms>"}}
@@ -70,6 +72,8 @@ PLACE_ROLES = {"scene.usda": "usd", "concept.png": "concept", "render.png": "ren
                "viewer.glb": "viewer"}
 PACKAGE = "package/"
 PIECES = "pieces/"  # a place's piece list (score.scene version 2, 2099 #245) beside its scene package
+# The roles a model's record may state (tags `role`): score's ready.MADE_ROLES, the role the library lays it as.
+MODEL_ROLES = ("structure", "door", "fixed", "mount", "prop")
 NO_PICTURE = "a loose made file taken in (score-lib take-in): no picture made yet"
 PICTURE_ENDINGS = (".png", ".jpg")  # an entry's own preview picture (`picture` in the list)
 COMPARED_OUT = ("address", "version") + entries.UNSTAMPED
@@ -180,11 +184,29 @@ def checked(listed):
         raise Refused(f"{listed['id']}: not an entry id")
     if listed["kind"] == "effect" and EFFECT_USD["root"] not in listed["files"]:
         raise Refused(f"{listed['id']}: an effect entry holds its emitter as {EFFECT_USD['root']}")
+    stated = role_refused(listed)
+    if stated:
+        raise Refused(stated)
     for name in listed["files"]:
         try:
             entries.checked_name(name)
         except entries.UnsafeName as why:
             raise Refused(str(why)) from why
+
+
+def role_refused(listed):
+    """Why a listed entry's stated role (tags `role`) cannot go in, None when it can: one of MODEL_ROLES on a model, and
+    a model with no USD file of its own (a glTF-only one, whose file states no role as a code-built model's does) gives
+    its reason (tags `role_why`: a rocket on its pad held down by its launch clamps is fixed)."""
+    tags = listed.get("tags") or {}
+    role, why = tags.get("role"), tags.get("role_why")
+    if role is None and why is None:
+        return None
+    if listed["kind"] != "model" or role is None or len(role) != 1 or role[0] not in MODEL_ROLES:
+        return f"{listed['id']}: a role is one of {', '.join(MODEL_ROLES)} on a model, not {role} on a {listed['kind']}"
+    if not listed.get("usd") and not (why and len(why) == 1 and why[0].strip()):
+        return f"{listed['id']}: a model with no USD file of its own states why it is a {role[0]} (tags role_why)"
+    return None
 
 
 def settle(root, listed, about, sources):

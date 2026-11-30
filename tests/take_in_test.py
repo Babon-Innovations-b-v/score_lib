@@ -135,10 +135,20 @@ def test_refused_unknown_source_kind_and_ending(library, tmp_path):
     listed["entries"][1]["kind"] = "ground"
     listed["entries"].append({"kind": "sound", "id": "odd", "title": "Odd", "made_with": [{"what": "x", "source": CC0}],
                               "files": {"audio/odd.txt": {"path": str(folder / "hum.ogg"), "from": "odd.txt"}}})
+    model = listing(folder)["entries"][1]  # a model's stated role: a known one, a glTF-only one's with its reason
+    listed["entries"] += [dict(model, id=f"box.{name}", tags=tags) for name, tags in (
+        ("pad", {"role": ["launchpad"]}), ("unsaid", {"role": ["fixed"]}), ("twice", {"role": ["fixed", "prop"]}),
+        ("why", {"role_why": ["held down"]}))]
     report = take_in.take_in(library, from_environment(), listed)
-    assert [row["id"] for row in report["refused"]] == ["sound/hum.recordings", "ground/box.gltf", "sound/odd"]
-    assert "not in sources.toml" in report["refused"][0]["why"]
+    assert [row["id"] for row in report["refused"]] == ["sound/hum.recordings", "ground/box.gltf", "sound/odd",
+                                                        "model/box.pad", "model/box.unsaid", "model/box.twice",
+                                                        "model/box.why"]
+    assert "not in sources.toml" in report["refused"][0]["why"] and "role_why" in report["refused"][4]["why"]
     assert not list((library / "entries").rglob("entry.json"))
+    held = dict(model, id="box.held", tags={"role": ["fixed"], "role_why": ["held down by its launch clamps"]})
+    report = take_in.take_in(library, from_environment(), {**listing(folder), "entries": [held]})
+    assert report["new"] == ["model/box.held@1"], report
+    assert entries.load_address(library, "model/box.held@1")["tags"]["role"] == ["fixed"]
 
 
 def test_verify_holds_taken_in_entries_whole(library, tmp_path):
