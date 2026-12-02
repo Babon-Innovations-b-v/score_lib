@@ -1,0 +1,76 @@
+{
+  "address": "model/hatch_wheel.capsule@1",
+  "files": {
+    "hatch_wheel.capsule-final.glb": {
+      "bytes": 89632,
+      "role": "gltf",
+      "sha256": "e802f2fb596d1650b8c5c536c9b51ddc09db6319742d2acebdb31b894c681130"
+    },
+    "hatch_wheel.capsule-hulls.glb": {
+      "bytes": 326392,
+      "role": "gltf",
+      "sha256": "682c415b15894984f93a6dcd555eedff975be443f1f99b18d236548ab70153f9"
+    },
+    "hatch_wheel.capsule.json": {
+      "bytes": 1281,
+      "role": "record",
+      "sha256": "6bbccfc750127553e872ee5003da175e95e4ef8f5e27b3c80c56c38a9b50aed7"
+    },
+    "hatch_wheel.capsule.usda": {
+      "bytes": 379706,
+      "role": "usd",
+      "sha256": "ecc92be28b2f347d2b0d581d1b65d3723d7fcbd79ad955d57a265d2e1e962fdc"
+    }
+  },
+  "id": "hatch_wheel.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "723cb74cfb4e6cf08726df18aa5de82b16ce56bc",
+    "files_from": {
+      "hatch_wheel.capsule-final.glb": "made/hatch_wheel.capsule-final.glb",
+      "hatch_wheel.capsule-hulls.glb": "made/hatch_wheel.capsule-hulls.glb",
+      "hatch_wheel.capsule.json": "made/hatch_wheel.capsule.json",
+      "hatch_wheel.capsule.usda": "made/hatch_wheel.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "hatch_wheel.capsule: built in code as cockpit_kit's wheel of parts metal, valve at 0.2 x 0.033 x 0.2 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "72fbdab368479b89"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "hatch wheel",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/hatch_wheel.capsule/1/hatch_wheel.capsule.usda",
+    "root": "hatch_wheel.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

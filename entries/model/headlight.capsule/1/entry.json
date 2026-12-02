@@ -1,0 +1,76 @@
+{
+  "address": "model/headlight.capsule@1",
+  "files": {
+    "headlight.capsule-final.glb": {
+      "bytes": 221472,
+      "role": "gltf",
+      "sha256": "9a6d8c1b9c85fe9e8509d7a52821370a8e88671801dbf3447c9f3be1090992be"
+    },
+    "headlight.capsule-hulls.glb": {
+      "bytes": 114112,
+      "role": "gltf",
+      "sha256": "1362c1f249379f9cca6fbfb5291b610ce115aada1a364f87e536b530bf7b8d49"
+    },
+    "headlight.capsule.json": {
+      "bytes": 1318,
+      "role": "record",
+      "sha256": "5ac051ef6bc6b6acd20ebae3f2a54f504c6aeeeb7465dcfeda660e25386c0769"
+    },
+    "headlight.capsule.usda": {
+      "bytes": 872810,
+      "role": "usd",
+      "sha256": "ef72dfc7b1dcc73363499aa51938edff53ac9fe74a6ca2d169892ecafe5f0acf"
+    }
+  },
+  "id": "headlight.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "723cb74cfb4e6cf08726df18aa5de82b16ce56bc",
+    "files_from": {
+      "headlight.capsule-final.glb": "made/headlight.capsule-final.glb",
+      "headlight.capsule-hulls.glb": "made/headlight.capsule-hulls.glb",
+      "headlight.capsule.json": "made/headlight.capsule.json",
+      "headlight.capsule.usda": "made/headlight.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "headlight.capsule: built in code as cockpit_kit's headlight of parts band, hull at 1.9564 x 1.9564 x 0.904 m (score place_build hardware code), laid as a structure"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "9509605f0c6ee39a"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "structure"
+    ]
+  },
+  "title": "headlight",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/headlight.capsule/1/headlight.capsule.usda",
+    "root": "headlight.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

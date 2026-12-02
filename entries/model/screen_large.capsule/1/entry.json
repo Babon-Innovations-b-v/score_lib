@@ -1,0 +1,76 @@
+{
+  "address": "model/screen_large.capsule@1",
+  "files": {
+    "screen_large.capsule-final.glb": {
+      "bytes": 63016,
+      "role": "gltf",
+      "sha256": "12655adb81c8094f5bd9c59af3055020fec38e847c10feb91e0b8acf5ce5e063"
+    },
+    "screen_large.capsule-hulls.glb": {
+      "bytes": 34800,
+      "role": "gltf",
+      "sha256": "80993dba6df42905eaec02787c8e6e047ea14a8de7e2c8ce029518ff06fa73de"
+    },
+    "screen_large.capsule.json": {
+      "bytes": 1758,
+      "role": "record",
+      "sha256": "a58c55a927ba3f1743294afc937a252cd2a6d7201fc312bbde5dcfd1e57535cc"
+    },
+    "screen_large.capsule.usda": {
+      "bytes": 105778,
+      "role": "usd",
+      "sha256": "a60c7f0fe9bae10dd0f1ebc8ae85a86853e3e3820e5ca8dfeaa9b47c04163416"
+    }
+  },
+  "id": "screen_large.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "723cb74cfb4e6cf08726df18aa5de82b16ce56bc",
+    "files_from": {
+      "screen_large.capsule-final.glb": "made/screen_large.capsule-final.glb",
+      "screen_large.capsule-hulls.glb": "made/screen_large.capsule-hulls.glb",
+      "screen_large.capsule.json": "made/screen_large.capsule.json",
+      "screen_large.capsule.usda": "made/screen_large.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "screen_large.capsule: built in code as cabin_shell's display of parts bezel, fastener, frame, screen at 0.33 x 0.0478 x 0.22 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "80a76b1711690676"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "screen large",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/screen_large.capsule/1/screen_large.capsule.usda",
+    "root": "screen_large.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}

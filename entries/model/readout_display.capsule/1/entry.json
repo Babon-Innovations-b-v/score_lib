@@ -1,0 +1,76 @@
+{
+  "address": "model/readout_display.capsule@1",
+  "files": {
+    "readout_display.capsule-final.glb": {
+      "bytes": 41360,
+      "role": "gltf",
+      "sha256": "9dc79663ccb96eb136d7245a073eca456ad6abe604565026e0049387336ccb00"
+    },
+    "readout_display.capsule-hulls.glb": {
+      "bytes": 73508,
+      "role": "gltf",
+      "sha256": "0b17aa72f6e9b04c39a57e53089835959cc3728c565e71d685adefcd515f3042"
+    },
+    "readout_display.capsule.json": {
+      "bytes": 1776,
+      "role": "record",
+      "sha256": "45d9740a457bebc31bd64395df89f38af221cc15a3d783918a8004c7486a3114"
+    },
+    "readout_display.capsule.usda": {
+      "bytes": 62699,
+      "role": "usd",
+      "sha256": "ec39e84b3569a1ee5de33681d0589e62be2cd0be86389f95b3754c61fd4f8476"
+    }
+  },
+  "id": "readout_display.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "723cb74cfb4e6cf08726df18aa5de82b16ce56bc",
+    "files_from": {
+      "readout_display.capsule-final.glb": "made/readout_display.capsule-final.glb",
+      "readout_display.capsule-hulls.glb": "made/readout_display.capsule-hulls.glb",
+      "readout_display.capsule.json": "made/readout_display.capsule.json",
+      "readout_display.capsule.usda": "made/readout_display.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "readout_display.capsule: built in code as cabin_shell's display of parts bezel, fastener, frame, screen at 0.11 x 0.0378 x 0.045 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "a9dc13cb728d57bc"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "readout display",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/readout_display.capsule/1/readout_display.capsule.usda",
+    "root": "readout_display.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}
