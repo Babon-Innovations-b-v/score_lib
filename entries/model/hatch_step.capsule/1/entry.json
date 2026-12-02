@@ -1,0 +1,76 @@
+{
+  "address": "model/hatch_step.capsule@1",
+  "files": {
+    "hatch_step.capsule-final.glb": {
+      "bytes": 6184,
+      "role": "gltf",
+      "sha256": "09ef86a2ee264fc11ea6b2330a66ff508199d41483777020e6a3cb7149306dcd"
+    },
+    "hatch_step.capsule-hulls.glb": {
+      "bytes": 2456,
+      "role": "gltf",
+      "sha256": "5c0224a893f038eded64f3a509a3fc94d35ba7efbcddb6ec59283984e7141dfe"
+    },
+    "hatch_step.capsule.json": {
+      "bytes": 1237,
+      "role": "record",
+      "sha256": "c9750a2e7e00a3619a0d634a986232178d2f38f5204e243d17e64bb058ee309f"
+    },
+    "hatch_step.capsule.usda": {
+      "bytes": 16448,
+      "role": "usd",
+      "sha256": "54bca6908a7988df69766ad60eadaaa8758921c81b663902e1e34198d43bce91"
+    }
+  },
+  "id": "hatch_step.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "723cb74cfb4e6cf08726df18aa5de82b16ce56bc",
+    "files_from": {
+      "hatch_step.capsule-final.glb": "made/hatch_step.capsule-final.glb",
+      "hatch_step.capsule-hulls.glb": "made/hatch_step.capsule-hulls.glb",
+      "hatch_step.capsule.json": "made/hatch_step.capsule.json",
+      "hatch_step.capsule.usda": "made/hatch_step.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "hatch_step.capsule: built in code as cockpit_kit's tread of parts tread at 0.5046 x 0.4845 x 0.1459 m (score place_build hardware code), laid as a structure"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "90c0e7eda18cc447"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "structure"
+    ]
+  },
+  "title": "hatch step",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/hatch_step.capsule/1/hatch_step.capsule.usda",
+    "root": "hatch_step.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}
