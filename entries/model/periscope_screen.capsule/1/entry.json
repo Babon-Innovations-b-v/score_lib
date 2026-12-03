@@ -1,0 +1,76 @@
+{
+  "address": "model/periscope_screen.capsule@1",
+  "files": {
+    "periscope_screen.capsule-final.glb": {
+      "bytes": 41372,
+      "role": "gltf",
+      "sha256": "66cf243a52cc161fbdc86471d77eca3f04eeca913ebf182b5d21a2bb21c1339e"
+    },
+    "periscope_screen.capsule-hulls.glb": {
+      "bytes": 136136,
+      "role": "gltf",
+      "sha256": "ee5ca1c9fca82226525c79d960dda4b4cc1e1ce4b994fee2f3995c9391c39260"
+    },
+    "periscope_screen.capsule.json": {
+      "bytes": 1704,
+      "role": "record",
+      "sha256": "bbbd5a01df29dbe8e6d5446e0749e56ba7d7b6e267a3874c2940ea29cb0e61c5"
+    },
+    "periscope_screen.capsule.usda": {
+      "bytes": 62753,
+      "role": "usd",
+      "sha256": "6b69a083c7a05c5205fe4c593738a5e00939c86420f626c3c2e0ae88d28ba2b8"
+    }
+  },
+  "id": "periscope_screen.capsule",
+  "kind": "model",
+  "picture": null,
+  "picture_reason": "a loose made file taken in (score-lib take-in): no picture made yet",
+  "provenance": {
+    "commit": "27d613bde50a2c9fedd3afad42d97a0e1bdbf2c2",
+    "files_from": {
+      "periscope_screen.capsule-final.glb": "made/periscope_screen.capsule-final.glb",
+      "periscope_screen.capsule-hulls.glb": "made/periscope_screen.capsule-hulls.glb",
+      "periscope_screen.capsule.json": "made/periscope_screen.capsule.json",
+      "periscope_screen.capsule.usda": "made/periscope_screen.capsule.usda"
+    },
+    "made_with": [
+      {
+        "by": "score",
+        "what": "CoACD hulls and a real-world mass a part (Claude's answer) by score place_build make's sim"
+      },
+      {
+        "by": "score",
+        "what": "periscope_screen.capsule: built in code as cabin_shell's display of parts bezel, fastener, frame, screen at 0.0758 x 0.0278 x 0.0554 m (score place_build hardware code), laid as a mount"
+      }
+    ],
+    "taken_from": "score place_build hardware code (built in code)",
+    "world": "world1"
+  },
+  "requires": [],
+  "schema": "score-lib-entry/1",
+  "seen_in": [],
+  "state": "draft",
+  "tags": {
+    "code_key": [
+      "417db1a7bcd2b21f"
+    ],
+    "maker": [
+      "score_code"
+    ],
+    "role": [
+      "mount"
+    ]
+  },
+  "title": "Periscope screen (built, capsule)",
+  "usd": {
+    "default_prim": "/piece",
+    "layer": "base",
+    "meters_per_unit": 1.0,
+    "path": "score_lib/model/periscope_screen.capsule/1/periscope_screen.capsule.usda",
+    "root": "periscope_screen.capsule.usda",
+    "up_axis": "Y",
+    "use": "reference"
+  },
+  "version": 1
+}
